@@ -23,7 +23,8 @@ Vice Chairperson, The AI & ML Club (TAM-VIT) · Best Technical Club 2025
 Third-year CS undergrad at VIT Vellore. I build end-to-end AI systems, from edge inference pipelines on NVIDIA Jetson hardware to full-stack web apps backed by LLMs. Most of my work sits at the intersection of computer vision, NLP, and real-world Indian-context problems.
 
 -  Interned as an **AI Intern at Skylark Drones**, shipping 5 production defect-detection models for drone-based power transmission tower inspection, plus the evaluation and inference tooling behind them
--  Built **Hawk-I**, a drone infrastructure inspection system with dual-model edge inference (YOLOv11n TensorRT INT8 + Grounding DINO), DINOv2 temporal anomaly detection, and Gemma-3 LLM report generation
+-  Built **Hawk-I**, a drone infrastructure inspection system with dual-model edge inference (fine-tuned YOLOv11n + open-vocabulary YOLO-World), SAM 2.1 segmentation, DINOv2 false-positive rejection, and Gemma 3 report generation
+-  Built **Khoj**, a leaderless ESP32 drone swarm for GPS-denied search and rescue, and **cutaway**, an agent skill that draws any codebase as an engineering sheet
 -  Built **KisanSathi**, an offline-first crop disease detection app with a MobileNetV2 TFLite model and a Random Forest crop recommender
 -  Exploring **deep learning architectures**, **edge AI deployment**, and **LLM orchestration**
 -  Open to collaborating on ML/AI projects, open-source tools, and hackathon teams
@@ -80,7 +81,7 @@ Third-year CS undergrad at VIT Vellore. I build end-to-end AI systems, from edge
   <tr>
     <td width="50%" valign="top">
       <h3>🚁 <a href="https://github.com/Arvoxis/hawk-i">Hawk-I</a></h3>
-      <p>Drone-based infrastructure inspection system with dual-model edge inference on NVIDIA Jetson Orin Nano. YOLOv11n (TensorRT INT8, 60+ FPS) + Grounding DINO zero-shot detection, SAM 3 segmentation, DINOv2 temporal anomaly detection, and Gemma-3 12B LLM report generation grounded in IS 456 / IRC standards.</p>
+      <p>Drone-based infrastructure inspection with dual-model edge inference on NVIDIA Jetson Orin Nano: a fine-tuned YOLOv11n for known defects plus text-prompted YOLO-World. SAM 2.1 masks give real-world defect area, DINOv2 rejects false positives, and Gemma 3 writes the inspection report.</p>
       <p>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -103,21 +104,42 @@ Third-year CS undergrad at VIT Vellore. I build end-to-end AI systems, from edge
   <tr>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/Arvoxis/StockSense">StockSense</a></h3>
-      <p>AI-powered stock dashboard with real-time prices, interactive charts, and Claude AI buy/sell/hold recommendations. Built with a Node.js backend, MongoDB for persistence, and Finnhub for live market data.</p>
+      <p>AI-powered stock dashboard with real-time prices, technical indicators and LLM buy/sell/hold calls (Llama 3.3 70B on Groq). Express + MongoDB backend, React client, Finnhub for live market data.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Claude%20API-CC785C?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3>🛰️ <a href="https://github.com/Arvoxis/Khoj">Khoj</a></h3>
+      <p>Leaderless drone swarm for GPS-denied disaster search and rescue. ESP32 boards coordinate over an ESP-NOW mesh by decentralised auction, localise victims by RF, and confirm a survivor only when two drones agree. A Jetson runs YOLOv11 (mAP50 0.934, TensorRT FP16).</p>
+      <p>
+        <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+        <img src="https://img.shields.io/badge/YOLOv11-00C4B4?style=flat-square"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+      </p>
+      <p><strong>INNOHACK 2.0</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📐 <a href="https://github.com/Arvoxis/cutaway">cutaway</a></h3>
+      <p>An agent skill that draws any codebase as an engineering drafting sheet: real module dependencies, import cycles and churn in one self-contained interactive SVG. Zero dependencies, with a ten-check layout audit that CI runs on cutaway itself. Works with Claude Code, Codex, Gemini CLI and OpenCode.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Agent%20Skill-1e3a5f?style=flat-square"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/Arvoxis/Research-assistant">Research Intelligence Engine</a></h3>
-      <p>Multi-source document pipeline with semantic search, knowledge graph construction, claim extraction, and literature gap detection. FastAPI backend with a React frontend and real-time streaming results via FAISS + spaCy.</p>
+      <p>Multi-source research engine: fans out across arXiv, Wikipedia and the web, then extracts claims, scores evidence, builds a knowledge graph and flags contradictions and gaps. FAISS + spaCy pipeline behind a FastAPI server that streams results to the browser over SSE.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
         <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
         <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
       </p>
     </td>
   </tr>
