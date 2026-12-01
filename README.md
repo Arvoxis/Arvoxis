@@ -134,12 +134,12 @@ Third-year CS undergrad at VIT Vellore. I build end-to-end AI systems, from edge
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/Arvoxis/CipherFlow">CipherFlow</a></h3>
-      <p>Self-supervised foundation model for encrypted-traffic classification from flow shape alone (packet size, timing, direction), with no payload inspection. Masked-token pretraining on unlabeled flows, few-shot fine-tuning, and robustness to padding and jitter evasion.</p>
+      <h3>🔬 <a href="https://github.com/Arvoxis/Research-assistant">Research Intelligence Engine</a></h3>
+      <p>Multi-source research engine: fans out across arXiv, Wikipedia and the web, then extracts claims, scores evidence, builds a knowledge graph and flags contradictions and gaps. FAISS + spaCy pipeline behind a FastAPI server that streams results to the browser over SSE.</p>
       <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Transformer-6A1B9A?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
+        <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square"/>
       </p>
     </td>
   </tr>
